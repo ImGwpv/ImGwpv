@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "ImGwpv",
-  "seed": "#2A2413",
-  "seedFromAvatar": true,
-  "scheme": "tonalSpot",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -27,11 +27,11 @@
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
+        "label": "France"
       },
       {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "HTML - Python - CSS - JSON"
       }
     ]
   },
@@ -119,15 +119,11 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/tryrain"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://discord.gg/tryrain"
       }
     ],
     "variant": "chip",
