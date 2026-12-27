@@ -1,21 +1,41 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="still/header.webp">
+    <img src="header.webp" width="100%" alt="Interne, developer and designer, building PreSync and Waver. A black cat, and eyes that open one after the other in the trees at night.">
+  </picture>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m ImGwpv"></picture>
+### Hey, I'm Interne
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="32.661%" alt=""></picture><a href="https://t.me/tryrain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://discord.gg/tryrain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="16.552%" alt="discord"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="32.661%" alt=""></picture>
+I design and build small apps around music and Discord. Right now I'm working on **PreSync** and **Waver**.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+<p>
+  <a href="https://presync.fun"><img src="presync.webp" width="100%" alt="PreSync. Your Discord. Your style. Shows your music, games and apps on your Discord profile, designed your way. Free for Windows 11. More than 21,000 games and 26 apps."></a>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+<p align="center">
+  <a href="https://presync.fun"><img src="btn-site.webp" width="33.33%" alt="presync.fun"></a><a href="https://discord.gg/presync"><img src="btn-discord.webp" width="33.33%" alt="Join the PreSync Discord"></a><a href="https://github.com/PreSyncApp/desktop"><img src="btn-github.webp" width="33.33%" alt="PreSync on GitHub"></a>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+### Organization
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+<p>
+  <a href="https://github.com/PreSyncApp"><img src="organization.webp" width="100%" alt="PreSyncApp, the organization behind PreSync. I co-founded it. Repositories: desktop and website."></a>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+### More projects
 
-<a href="https://tryrain.fun/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Try Rain Music App"></picture></a>
+<p>
+  <a href="https://github.com/trywaver/desktop"><img src="waver.webp" width="100%" alt="Waver. Lyrics that follow the voice. A desktop music player with word-by-word lyrics, real sound controls and your own library. JavaScript, Windows."></a>
+</p>
 
-<a href="https://metawka.github.io/expressive-profile/?from=ImGwpv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+<p>
+  <a href="https://github.com/ImGwpv/Prisme"><img src="prisme.webp" width="50%" alt="Prisme: a real-time audio visualizer for FL Studio. Eight modes, all drawn from the real signal. C++, VST3, Windows."></a><a href="https://github.com/ImGwpv/Vyro"><img src="vyro.webp" width="50%" alt="Vyro: a GPS simulator for Android. Teleport, follow real roads or fly between airports."></a>
+</p>
 
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="still/footer.webp">
+    <img src="footer.webp" width="100%" alt="Cat eyes blinking in the trees at night">
+  </picture>
+</p>
