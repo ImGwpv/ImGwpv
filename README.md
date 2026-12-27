@@ -5,10 +5,6 @@
   </picture>
 </p>
 
-### Hey, I'm Interne
-
-I design and build small apps around music and Discord. Right now I'm working on **PreSync** and **Waver**.
-
 <p>
   <a href="https://presync.fun"><img src="presync.webp" width="100%" alt="PreSync. Your Discord. Your style. Shows your music, games and apps on your Discord profile, designed your way. Free for Windows 11. More than 21,000 games and 26 apps."></a>
 </p>
