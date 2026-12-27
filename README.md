@@ -13,13 +13,9 @@
   <a href="https://presync.fun"><img src="btn-site.webp" width="33.33%" alt="presync.fun"></a><a href="https://discord.gg/presync"><img src="btn-discord.webp" width="33.33%" alt="Join the PreSync Discord"></a><a href="https://github.com/PreSyncApp/desktop"><img src="btn-github.webp" width="33.33%" alt="PreSync on GitHub"></a>
 </p>
 
-### Organization
-
 <p>
   <a href="https://github.com/PreSyncApp"><img src="organization.webp" width="100%" alt="PreSyncApp, the organization behind PreSync. I co-founded it. Repositories: desktop and website."></a>
 </p>
-
-### More projects
 
 <p>
   <a href="https://github.com/trywaver/desktop"><img src="waver.webp" width="100%" alt="Waver. Lyrics that follow the voice. A desktop music player with word-by-word lyrics, real sound controls and your own library. JavaScript, Windows."></a>
